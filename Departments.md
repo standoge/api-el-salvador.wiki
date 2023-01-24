@@ -1,5 +1,3 @@
-# Departments of El Salvador
-
 This endpoint return data about El Salvador departments. It connects with DB to extract the `depname` attribute. Using the `ORM` make relationships to also return municipalities within department and the zone that belongs.
 
 ## DB Entity
