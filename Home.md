@@ -35,7 +35,7 @@ erDiagram
 
 
 ## Scrapers
-The most important packages used for this purpose are four. They will have its own page to explain deeply how they work. There are `image-bing-urls`, `Google-Image-API`, `Bing-Search-Web` and an own package `souvenir-sv`.
+The most important packages used for this purpose are four. They will have its own page to explain deeply how they work. There are `image-bing-urls`, `Google-Image-API`, `Bing-Search-Web` and an own scraper developed with `BeautifulSoup4`. These scrapers are packaged in `souvenir-sv`.
 
 
 
